@@ -95,8 +95,7 @@ python src/evaluate.py --data data/sample_sales.csv --models_dir models --out da
 python src/optimize_inventory.py --data data/sample_sales.csv --models_dir models --out data/inventory_plan.csv --ordering_cost 120 --holding_rate 0.25 --lead_time_days 7 --service_level 0.95
 ```
 
-### Colab
-Open `notebooks/quickstart.ipynb` via the badge (update the link once pushed to GitHub).
+
 
 ### Formulas
 EOQ: \( Q^* = \sqrt{\frac{2 D K}{h}} \) · Safety Stock: \( SS = z \cdot \sigma_L \) · ROP: \( ROP = d L + SS \)

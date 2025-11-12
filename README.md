@@ -1,6 +1,5 @@
 # Regressão para Otimização de Estoque (Python)  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/blob/main/notebooks/quickstart.ipynb)
 
-> Substitua `YOUR_GITHUB_USERNAME/YOUR_REPO_NAME` no badge acima após subir para o GitHub.
 
 Este projeto demonstra um fluxo completo de **previsão de demanda com regressão** e **otimização de estoque** (EOQ e Ponto de Ressuprimento). Inclui dados sintéticos, scripts de treino/avaliação/otimização, testes e CI via GitHub Actions.
 

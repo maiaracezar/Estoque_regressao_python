@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+.ipynb_checkpoints
+models/
+*.png
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
